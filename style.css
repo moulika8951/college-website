@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.glass {
+    background: rgba(255,255,255,0.1);
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(15px);
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* Cards */
+.card {
+    margin: 30px;
+    padding: 30px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+
+/* Courses */
+.course-box {
+    display: flex;
+    gap: 20px;
+}
+
+.course {
+    background: rgba(255,255,255,0.2);
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.course:hover {
+    transform: scale(1.1);
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #00c9ff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Input */
+input {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
